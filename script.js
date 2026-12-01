@@ -5,14 +5,14 @@ window.onload = () => {
         createBackgroundFlowers();
         createBells();
         createFireflies();
-    }, 1000);
+    }, 1001);
 };
 
 // ==========================
 // TYPEWRITER EFFECT
 // ==========================
 function typeMessage() {
-    const text = "For my baby LJ";
+    const text = " Guess the flower.";
     const title = document.getElementById("title");
     let i = 0;
     function type() {
