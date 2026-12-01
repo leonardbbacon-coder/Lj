@@ -5,7 +5,7 @@ window.onload = () => {
         createBackgroundFlowers();
         createBells();
         createFireflies();
-    }, 1000);
+    }, 1001);
 };
 
 // ==========================
